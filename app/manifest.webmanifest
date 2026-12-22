@@ -1,6 +1,6 @@
 {
   "background_color": "#111",
-  "description": "Shows overviews, tickets and information for every project realty's map, including assets for each layout.",
+  "description": "Shows overviews, tickets and information for every Project Reality's map, including assets for each layout.",
   "display": "standalone",
   "icons": [
     {
@@ -18,5 +18,5 @@
   ],
   "name": "Project Reality's Map Gallery",
   "short_name": "PR Gallery",
-  "start_url": "/mapgallery/#!"
+  "start_url": "./#!/"
 }
